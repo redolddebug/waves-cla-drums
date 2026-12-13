@@ -66,3 +66,4 @@ Waves Cla Drums ships in the common Windows plugin formats, so it loads in most 
 Waves and CLA Drums are trademarks of Waves Audio Ltd. This page is an independent quick-start reference and is not affiliated with or endorsed by Waves Audio.
 
 <!-- m:87c1195e8a -->
+
